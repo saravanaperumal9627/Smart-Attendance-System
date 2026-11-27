@@ -1,0 +1,5 @@
+{
+  "name": "Smart Attendance System",
+  "description": "An AI-powered attendance system with QR code generation, scanning, face recognition, and GPS geofencing for students and staff.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
